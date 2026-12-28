@@ -1,6 +1,5 @@
 {
   "queue": [
-    "r17",
     "r22",
     "r21",
     "r12",
@@ -27,10 +26,11 @@
   ],
   "completed": [
     "r05",
-    "r03"
+    "r03",
+    "r17"
   ],
-  "judge_index": 0,
-  "round": 28,
+  "judge_index": 1,
+  "round": 29,
   "hall_of_fame": [
     {
       "round_completed": 26,
